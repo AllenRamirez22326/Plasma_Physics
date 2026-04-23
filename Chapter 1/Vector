@@ -1,0 +1,9 @@
+#include <vector>
+using namespace std;
+
+int main(){
+    const int ni=21;
+    vector<double> phi(ni);
+    vector<double> rho(ni, const::QE*1e12);
+    vector<double> ef(ni);
+}
